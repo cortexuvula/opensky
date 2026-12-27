@@ -63,6 +63,9 @@ Hyprland can intercept Ctrl + Space and Esc. Run `omarchy menu keybindings --pri
 | --- | --- | --- |
 | Super + Alt + O | `opensky` | Open Opensky or bring the bar back. |
 | Super + Alt + Esc | `opensky --stop` | End the session and hide the bar. |
+| Ctrl + Space (optional) | toggle bind in the same file | Show the bar when hidden, hide it when visible. Remove it if your keymap already uses Ctrl + Space. |
+
+The optional Ctrl + Space bind toggles on the bar's visibility, not on focus: the bar can stay open while another window keeps focus, and the bind still closes it. The bar's window rule sets `border_size = 0` so Hyprland doesn't draw a square border around the capsule.
 
 If Opensky is outside your `PATH`, use the absolute path in both bindings. Try the stop shortcut before asking a model to control your desktop.
 
